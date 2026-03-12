@@ -219,6 +219,5 @@ These improvements would make the system more scalable and suitable for real-wor
 Amal Aljohani
 Information Technology Student
 
-Tarafh alakor @tarafh-alakor
-
+ @tarafh-alakor
 Information Technology Student
